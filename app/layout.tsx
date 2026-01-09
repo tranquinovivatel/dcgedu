@@ -12,10 +12,19 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "7Smile Angola | Instituição de Ensino de Línguas",
-  description:
-    "Aprenda Inglês e Alemão com a 7Smile Angola. Metodologia CLIL, certificação internacional Kaplan, professores capacitados. Aulas presenciais e online em Luanda.",
-  keywords: ["7Smile Angola", "cursos de inglês", "cursos de alemão", "CLIL", "Kaplan", "Luanda", "aprender inglês"],
+  title: "DCG Edu | Educação e Formação de Excelência",
+description:
+  "A DCG Edu oferece formação em línguas, educação profissional e soluções educacionais inovadoras. Metodologia moderna, certificações internacionais e ensino presencial e online.",
+keywords: [
+  "DCG Edu",
+  "educação",
+  "formação profissional",
+  "cursos de línguas",
+  "ensino de qualidade",
+  "certificação internacional",
+  "formação online",
+  "formação presencial"
+],
   icons: {
     icon: [
       {
